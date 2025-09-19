@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Task-4</title>
+    <link rel="stylesheet" href="styel.css">
+    <link rel="icon" href="image/favicon.ico">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
+</head>
+<body >
+    <div class="my-3">
+        <h3 class="ms-3">CREATE BOOKING</h3>
+        <hr>
+    </div>
+    <div class="line"></div>
+    <div class=" my-4">
+    <div class="table-responsive responsive-table col-lg-12">
+        <table class="table table custom-table ms-2 table align-middle">
+            <thead>
+                <tr>
+                    <th scope="col">S.NO</th>
+                    <th scope="col">ROUTE TYPE</th>
+                    <th scope="col">ORIGIN</th>
+                    <th scope="col">DESTINATION</th>
+                    <th scope="col">ETD</th>
+                    <th scope="col">ETA</th>
+                    <th scope="col">VESSEL</th>
+                    <th scope="col">VOYAGE</th>
+                    <th scope="col">SERVICE</th>
+                    <th scope="col">VENDOR</th>
+                    <th scope="col"><button class="btn btn-success">+ Add</button></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <th scope="row">1</th>
+                <td data-label="ROUTE TYPE"><input class="form-control form-control-sm text-secondary" type="text" placeholder="Route Type"></td>
+                <td data-label="ORIGIN"><input class="form-control form-control-sm text-secondary" type="text" placeholder="Origin"></td>
+                <td data-label="DESTINATION"><input class="form-control form-control-sm text-secondary" type="text" placeholder="Destination"></td>
+                <td data-label="ETD"><input class="form-control form-control-sm text-secondary" type="text" placeholder="yyy-mm-dd"></td>
+                <td data-label="ETA"><input class="form-control form-control-sm text-secondary" type="text" placeholder="yyy-mm-dd"></td>
+                <td data-label="VESSEL"><input class="form-control form-control-sm text-secondary" type="text" placeholder="Vessel"></td>
+                <td data-label="VOYAGE"><input class="form-control form-control-sm text-secondary" type="text" placeholder="Voyage"></td>
+                <td data-label="SERVICE"><input class="form-control form-control-sm text-secondary" type="text" placeholder="Service"></td>
+                <td data-label="VENDOR"><input class="form-control form-control-sm text-secondary" type="text" placeholder="Search by name OR**"></td>
+                <td><button style="width: 5rem;" class="icon-btn btn-sm"><i class="bi bi-trash3"></i></button></td>
+            </tbody>
+        </table>
+        </table>
+    </div>
+    <br>
+
+    <div class="border-line">
+        <div class="row">
+            <div class="line2 line4 line6 col-12 col-md-6 col-lg-4">
+                <h6>CRO TYPE</h6>
+                    <span class="text-secondary"><input class="my-3 me-3" type="radio">AUTO</span>
+                    <span class="text-secondary"><input class="ms-5 me-3" type="radio">MANUAL</span>
+                    <h6>FORWARDER</h6>
+                    <input style="border-bottom: 1px solid lightgray; min-width: 100%;" class="my-3 line3" type="text" placeholder="Choose">
+            </div>
+
+            <div class="line2 line4 line7 col-12 col-md-6 col-lg-4">
+                <h6>CRO#</h6>
+                    <input class="my-3 "type="text" placeholder="CRO#" style="border-bottom: 1px solid lightgray; min-width: 100%;">
+                    <h6>STATUS</h6>
+                    <input class="my-3 "type="text" placeholder="Status" style="border-bottom: 1px solid lightgray; min-width: 100%;">
+            </div>
+
+            <div class="line4 line5 line6 col-12 col-md-6 col-lg-4">
+                <table class="table table-borderless td-color my-3">
+                <thead>
+                    <tr>
+                        <th>UNIT SIZE</th>
+                        <th>NOS OF UNITS</th>
+                        <th>FREIGHT</th>
+                    </tr>
+                </thead>
+                </table>
+
+                <div class="d-flex flex-row mb-2">
+                    <div class="col-2 text-secondary ms-2">20' GP</div>
+                    <div class="col-1 ms-4" style="font-size: 1.5rem; color: grey;">×</div>
+                    <div class="col-5 d-flex align-items-center mx-2">
+                        <button class="btn btn-sm" style="width: 3rem; height: 2.4rem; border: 2px solid gray; color: grey;">−</button>
+                        <input type="text" class="form-control int1 text-center mx-2" value="0" style="width: 3rem; border:2px solid grey;">
+                        <button class="btn btn-sm" style="width: 3rem; height: 2.4rem; border: 2px solid grey; color: grey;">+</button>
+                    </div>
+                    <div class="col-4">
+                        <input type="text" class="form-control int text-center" style="border: 2px solid grey;" value="0">
+                    </div>
+                </div>
+
+                <div class="d-flex flex-row mb-2">
+                    <div class="col-2 text-secondary ms-2">40' GP</div>
+                    <div class="col-1 ms-4" style="font-size: 1.5rem; color: grey;">×</div>
+                    <div class="col-5 d-flex align-items-center mx-2">
+                        <button class="btn btn-sm" style="width: 3rem; height: 2.4rem; border: 2px solid gray; color: grey;">−</button>
+                        <input type="text" class="form-control int1 text-center mx-2" value="0" style="width: 3rem; border:2px solid grey;">
+                        <button class="btn btn-sm" style="width: 3rem; height: 2.4rem; border: 2px solid grey; color: grey;">+</button>
+                    </div>
+                    <div class="col-4">
+                        <input type="text" class="form-control int text-center" style="border: 2px solid grey; color: grey;" value="0">
+                    </div>
+                </div>
+
+                <div class="d-flex flex-row mb-2">
+                    <div class="col-2 text-secondary ms-2">40' HC</div>
+                    <div class="col-1 ms-4" style="font-size: 1.5rem; color: grey;">×</div>
+                    <div class="col-5 d-flex align-items-center mx-2">
+                        <button class="btn btn-sm" style="width: 3rem; height: 2.4rem; border: 2px solid gray; color: grey;">−</button>
+                        <input type="text" class="form-control int1 text-center mx-2" value="0" style="width: 3rem; border:2px solid grey;">
+                        <button class="btn btn-sm" style="width: 3rem; height: 2.4rem; border: 2px solid grey; color: grey;">+</button>
+                    </div>
+                    <div class="col-4">
+                        <input type="text" class="form-control int text-center" style="border: 2px solid grey; color: grey;" value="0">
+                    </div>
+                </div>
+            </div>
+
+
+             <div class="line2 line4 line7 col-12 col-md-6 col-lg-4">
+                <h6>DEPOT</h6>
+                <input style="border-bottom: 1px solid lightgray; min-width: 100%;" class="my-3" type="text" placeholder="Choose">
+                <h6>TERMINAL</h6>
+                <input style="border-bottom: 1px solid lightgray; min-width: 100%;" class="my-3" type="text" placeholder="Choose">
+            </div>
+
+            <div class="line2 line4 line6 col-12 col-md-6 col-lg-4">
+                <h6>PRINCIPLE</h6>
+                <input style="border-bottom: 1px solid lightgray; min-width: 100%;" class="my-3" type="text" placeholder="PRINCIPLE">
+                <h6>AGENT</h6>
+                <input style="border-bottom: 1px solid lightgray; min-width: 100%;" class="my-3" type="text" placeholder="HASTIN CONTAINER LINE PTE LTD.">
+            </div>
+
+            <div class="line5 line4 line7 col-12 col-md-6 col-lg-4">
+                <h6>DATE OF ISSUE</h6>
+                <input style="border-bottom: 1px solid lightgray; min-width: 100%;" class="my-3" type="text" placeholder="2025-09-17">
+                <h6>VALIDITY</h6>
+                <input style="border-bottom: 1px solid lightgray; min-width: 100%;" class="my-3" type="text" placeholder="2025-09-24">
+            </div>
+
+            <div class="line2 line4 line6 line3 col-12 col-md-6 col-lg-4">
+                <h6>Reference No</h6>
+                <input style="border-bottom: 1px solid lightgray; min-width: 100%;" class="my-3" type="text" placeholder="Reference No">
+            </div>
+
+            <div class="line2 line4 line7 col-12 col-md-6 col-lg-4" style="border-bottom: 2px solid black; padding-bottom: 1rem;">
+                <h6>Comments</h6>
+                 <textarea class="form-control my-3" placeholder="Comments" id="floatingTextarea2" style="height: 10rem; border: none; border-bottom: 1px solid lightgray; min-width: 100%;" class="my-3 line3"></textarea>
+            </div>
+
+            <div class="line5 line4 line3 col-12 col-md-6 col-lg-4"></div>
+        </div>
+    </div>
+    <br>
+
+    <div class="div5">
+        <button>CONFIRM & CREATE</button>
+    </div>
+</div>
+</body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"crossorigin="anonymous"></script>
+</html>
